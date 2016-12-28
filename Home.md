@@ -1,24 +1,11 @@
-- sites/all/themes/bootstrap_lk
-- sites/all/modules/lokalkoenig/
+**ROAD MAP LK Contribute Version:**
 
-- src/   -- LK API
-- modules/
--- vku
--- functions
---- lokalkoenig_addkampagne
---- lokalkoenig_merkliste
---- lokalkoenig_node
---- lokalkoenig_search
---- lokalkoenig_user
----- user
----- stats
----- verlag
----- dashboard
--- core (Testing, Settings)
+* Node Classes run-able
+* User-Modules bugfree, remove orphaned functions
+* move vkuconnection to vku
+* remove/test GIF Creator from src-shared
+* implement Verlags-Log
 
-----------
-
-Todos:
-- move vkuconnection to vku
-- remove vkuaddon
-- remove vku_documents
+**2016-12-17**
+* remove vkuaddon
+* remove vku_documents
