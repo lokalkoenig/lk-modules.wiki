@@ -4,6 +4,7 @@
 * implement Test-Cases
 * convert Message View into preprocess hook
 * Verlag-Account & Access to Deactivted MA
+* Add Dokument hinzufügen zu VKU 1.0
 
 **2016-12-29**
 * move vkuconnection to vku
