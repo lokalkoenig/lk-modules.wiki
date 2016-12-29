@@ -3,6 +3,7 @@
 * implement Verlags-Log
 * implement Test-Cases
 * convert Message View into preprocess hook
+* Verlag-Account & Access to Deactivted MA
 
 **2016-12-29**
 * move vkuconnection to vku
