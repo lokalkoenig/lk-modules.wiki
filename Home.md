@@ -1,10 +1,13 @@
 **ROAD MAP LK Contribute Version:**
-
-* Node Classes run-able
 * User-Modules bugfree, remove orphaned functions
+* implement Verlags-Log
+* implement Test-Cases
+* convert Message View into preprocess hook
+
+**2016-12-29**
 * move vkuconnection to vku
 * remove/test GIF Creator from src-shared
-* implement Verlags-Log
+* Node Classes run-able
 
 **2016-12-17**
 * remove vkuaddon
