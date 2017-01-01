@@ -2,12 +2,14 @@
 * User-Modules bugfree, remove orphaned functions
 * convert Message View into preprocess hook
 * Verlag-Account & Access to Deactivted MA
-* Test Agentur-Zugang
 * Implement Alert-Module
 * Clean VKU Details-Modules / Downloads der Lizenzen
-* Remove unused modules
 
 ____
+
+**2017-01-01**
+* Test Agentur-Zugang
+* Remove unused modules
 
 **2016-12-31**
 * Add Dokument hinzufügen zu VKU 1.0
