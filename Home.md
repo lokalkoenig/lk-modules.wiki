@@ -1,15 +1,15 @@
 **ROAD MAP LK Contribute Version:**
-* User-Modules bugfree, remove orphaned functions
 * convert Message View into preprocess hook
 * Verlag-Account & Access to Deactivted MA
 * Implement Alert-Module
-* Clean VKU Details-Modules / Downloads der Lizenzen
 
 ____
 
 **2017-01-01**
 * Test Agentur-Zugang
+* User-Modules bugfree, remove orphaned functions
 * Remove unused modules
+* Clean VKU Details-Modules / Downloads der Lizenzen
 
 **2016-12-31**
 * Add Dokument hinzufügen zu VKU 1.0
