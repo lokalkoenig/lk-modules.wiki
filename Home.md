@@ -1,8 +1,10 @@
 **ROAD MAP LK Contribute Version:**
-* convert Message View into preprocess hook
 * Verlag-Account & Access to Deactivted MA
-* Implement Alert-Module
 
+**2017-01-02**
+* Implement Alert-Module
+* convert Message View into preprocess hook
+* Move Cron to admin and src
 ____
 
 **2017-01-01**
